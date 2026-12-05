@@ -1,4 +1,6 @@
-# Shared recall errors under rewiring
+# Shared recall errors under cue rewiring in a modular associative memory
+
+[Read the manuscript (PDF)](manuscript.pdf)
 
 Two copies of a modular associative memory store the same patterns and use the same recurrent weights. Changing which sources deliver the cue can move the sites that recall the wrong bit. The Lean proofs characterize this movement in the weak-load limit. The CPU simulator measures it in finite arrays by tracking the two sets of terminal defects.
 
@@ -65,3 +67,5 @@ python numerics/site_summary.py
 ```
 
 `summary.csv` reports shared-defect fractions and finite-field reference values. `budget-summary.csv` compares equal-budget allocations, and `finite-checks.json` gives their silent-error and flag counts. `site-convergence-summary.csv` compares predicted and observed defect sites. All outputs are written under `results/`.
+
+The proof and simulation code is available under the [MIT License](LICENSE).
